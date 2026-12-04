@@ -1,0 +1,58 @@
+/* 1. Desplazamiento suave y margen superior al saltar entre secciones */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+/* 2. Fondo general y espacio superior para que la barra fija no tape el Inicio */
+body {
+    background-color: #ffb74d;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 56px;
+}
+
+/* 3. Color azul marino institucional para barra, textos y etiquetas */
+.bg-cetis {
+    background-color: #ffb74d;
+}
+
+.titulo-principal {
+    color: #ffb74d;
+}
+
+.bg-etiqueta {
+    background-color: #fff3e0;
+    color: #ffb74d;
+    font-weight: 600;
+}
+
+/* 4. Estilos de los botones principales */
+.btn-cetis {
+    background-color: #ffb74d;
+    color: #fff3e0;
+    border: 2px solid #ffb74d;
+}
+
+.btn-cetis:hover {
+    background-color: #e65100;
+    border-color: #e65100;
+    color: #fff3e0;
+}
+
+.btn-outline-cetis {
+    color: #ef6c00;
+    border: 2px solid #ef6c00;
+    background-color: transparent;
+}
+
+.btn-outline-cetis:hover {
+    background-color: #ef6c00;
+    color: #fff3e0;
+}
+
+/* 5. Altura y degradado suave para la portada de Inicio */
+.seccion-inicio {
+    min-height: 75vh;
+    background: linear-gradient(180deg, #e9eff7 0%, #f4f6f9 100%);
+    padding: 60px 0;
+}

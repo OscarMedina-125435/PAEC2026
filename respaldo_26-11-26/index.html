@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cuestionario emocional</title>
+    <!-- ESTOS LINKS SON DE BOOTSTRAP Y LA CARPETA CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-cetis fixed-top shadow-sm">
+        <div class="container">
+            <!-- CON ESTO EL TITULO VA A LA IZQUIERDA DE LA PAGINA -->
+            <a class="navbar-brand fw-bold" href="#inicio">
+                Cuestionario-Emocional
+            </a>
+
+            <!-- ESTE ES EL BOTON PARA EL PANEL LATERAL DE 3 LINEAS-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- ENLACES A LA DERECHA PARA SALTAR A CADA SECCION -->
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#instrucciones">Instrucciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cuestionario">Cuestionario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- ESTE APARTADO TE DA LA BIENVENIDA -->
+    <header id="inicio" class="seccion-inicio d-flex align-items-center">
+        <div class="container text-center">
+            <!-- ETIQUETA PEQUEÑA ARRIBA DEL TITULO -->
+            <span class="badge rounded-pill bg-etiqueta px-3 py-2 mb-3">
+                Para jovenes de 15 a 18 años
+            </span>
+
+            <!-- TITULO PRINCIPAL DE TAMAÑO GRANDE  -->
+            <h1 class="display-5 fw-bold titulo-principal mb-3">
+                Cuestionario de Bienestar Emocional
+            </h1>
+
+            <!-- PEQUEÑO TEXTO DESCRIPTIVO -->
+            <p class="lead text-muted mx-auto mb-4" style="max-width: 680px;">
+                haznos saber tus respuestas y obtener un puntaje total 
+            </p>
+
+            <!-- BOTONES PARA EL NAVAR A LAS SECCIONES (INSTRUCCIONES Y CESTIONARIO) -->
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#instrucciones" class="btn btn-outline-cetis btn-lg px-4">
+                    Leer instrucciones
+                </a>
+                <a href="#cuestionario" class="btn btn-cetis btn-lg px-4">
+                    Ir al test
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCION DE INSTRUCCIONES CON FONDO BLACO Y BORDES ARRIBA/ABAJP -->
+    <section id="instrucciones" class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h2 class="h4 fw-bold titulo-principal mb-3">
+                        ¿Cómo responder esta ecuesta?
+                    </h2>
+                    <p class="text-secondary">
+                        Lee cada afirmacio con calma y selecciona la casilla que mejor describa con qué frecuencia te has sentido así durante las <strong>últimas dos semanas</strong>. No hay respuestas buenas ni malas.
+                    </p>
+
+                    <!-- Fila de 4 tarjetas para mostrar la escala de puntuación -->
+                    <div class="row g-3 mt-2 text-center">
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold titulo-principal">0</span>
+                                <small class="text-muted fw-semibold">Nunca</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold titulo-principal">1</span>
+                                <small class="text-muted fw-semibold">Varios días</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold titulo-principal">2</span>
+                                <small class="text-muted fw-semibold">Más de la mitad</small>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold titulo-principal">3</span>
+                                <small class="text-muted fw-semibold">Casi todos los días</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTADO RESERVADO PARA COLOCAR LAS PREGUNTAS-->
+    <main id="cuestionario" class="py-5">
+        <div class="container">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-5 text-center">
+                    <h3 class="h5 fw-bold titulo-principal">Área del Cuestionario</h3>
+                    <p class="text-muted mb-0">
+                        Aquí se integrará la tabla con las 10 afirmaciones y el cálculo de resultados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="py-4 bg-cetis text-white text-center">
+        <div class="container">
+            <small>Preparatoria CETis No. 61 &mdash; Cuesitonario Emocional</small>
+        </div>
+    </footer>
+
+    <!-- ink para que funcione el boostrap con java y se adapte a los celulares  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
