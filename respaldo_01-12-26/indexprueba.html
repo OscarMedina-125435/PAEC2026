@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario Emocional</title>
+
+    <!-- Links para los archivos Bootstrap y CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-cetis fixed-top">
+        <div class="container-fluid px-4 px-lg-5">
+            <a class="navbar-brand fw-bold" href="#inicio">Cuestionario Emocional</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#instrucciones">Instrucciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cuestionario">Cuestionario</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PORTADA PRINCIPAL -->
+    <header id="inicio" class="seccion-inicio">
+        <div class="container text-center">
+            <p class="adorno">──── ♡ ────</p>
+            <span class="badge rounded-pill bg-etiqueta px-3 py-2 mb-3">
+                Para jóvenes de 15 a 18 años
+            </span>
+            <h1 class="display-5 fw-bold titulo-principal mb-3">
+                Cuestionario de Bienestar Emocional
+            </h1>
+            <p class="lead mx-auto mb-4">
+                Conoce y entiende tus emociones, ¡tómate un momento para ti!
+            </p>
+        </div>
+    </header>
+
+    <!-- INSTRUCCIONES -->
+    <section id="instrucciones">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h2 class="h4 fw-bold mb-3">
+                        ¿Cómo responder esta encuesta?
+                    </h2>
+
+                    <p>
+                        Lee cada pregunta y elige la respuesta que más se acerque
+                        a cómo te has sentido durante las últimas dos semanas.
+                        Contesta con sinceridad, no hay respuestas buenas ni malas.
+                        Tómate tu tiempo, lo importante es responder de acuerdo
+                        con lo que realmente has sentido.
+                    </p>
+
+
+                    <!-- ESCALA DE RESPUESTAS -->
+                    <div class="row g-3 mt-2 text-center">
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold">0</span>
+                                <small class="fw-semibold">Nunca</small>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold">1</span>
+                                <small class="fw-semibold">Varios días</small>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold">2</span>
+                                <small class="fw-semibold">Más de la mitad</small>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-3">
+                            <div class="p-3 border rounded bg-light">
+                                <span class="d-block fs-4 fw-bold">3</span>
+                                <small class="fw-semibold">Casi todos los días</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUESTIONARIO -->
+    <main id="cuestionario">
+        <div class="container">
+            <div class="contenedor">
+                <div class="tarjeta">
+                    <h2>Encuesta emocional</h2>
+                    <p class="indicacion"> Durante estas últimas 2 semanas, ¿con qué frecuencia...? </p>
+
+                    
+                    <form id="encuesta">
+                        <h3 class="bloque"> Bloque 1: Estado de ánimo y energía</h3>
+
+                        <div class="pregunta">
+                            <p> Me he sentido con poca energía, cansado/a  o fatigado/a sin un motivo físico claro. </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p1" value="0" required> Nunca  </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p1" value="1">  Varios días </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p1" value="2"> Más de la mitad </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p1" value="3">  Casi todos los días</label>
+                            </div>
+                        </div>
+
+                        <div class="pregunta">
+                            <p>He sentido poco interés o placer al hacer
+                                las actividades que normalmente disfruto.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p2" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p2" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p2" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p2" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 3 -->
+                        <div class="pregunta">
+                            <p>
+                                Me he sentido desanimado/a, triste
+                                o con sensación de vacío.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p3" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p3" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p3" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p3" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- BLOQUE 2 -->
+                        <h3 class="bloque">
+                            Bloque 2: Estrés y ansiedad
+                        </h3>
+
+                        <!-- PREGUNTA 4 -->
+                        <div class="pregunta">
+                            <p>
+                                Me he sentido nervioso/a, ansioso/a
+                                o con los nervios de punta.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p4" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p4" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p4" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p4" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 5 -->
+                        <div class="pregunta">
+                            <p>
+                                No he podido dejar de preocuparme
+                                o controlar mis pensamientos negativos.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p5" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p5" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p5" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p5" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 6 -->
+                        <div class="pregunta">
+                            <p>
+                                Me he sentido abrumado/a por mis responsabilidades
+                                diarias (trabajo, estudios o familia).
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p6" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p6" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p6" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p6" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- BLOQUE 3 -->
+                        <h3 class="bloque">
+                            Bloque 3: Regulación emocional y entorno
+                        </h3>
+
+                        <!-- PREGUNTA 7 -->
+                        <div class="pregunta">
+                            <p>
+                                Me he sentido irritable o me he enojado
+                                con facilidad por situaciones pequeñas.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p7" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p7" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p7" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p7" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 8 -->
+                        <div class="pregunta">
+                            <p>
+                                He tenido dificultad para concentrarme
+                                en mis tareas o tomar decisiones cotidianas.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p8" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p8" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p8" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p8" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 9 -->
+                        <div class="pregunta">
+                            <p>
+                                He tenido problemas para conciliar el sueño,
+                                mantenerlo o he dormido demasiado.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p9" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p9" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p9" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p9" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- PREGUNTA 10 -->
+                        <div class="pregunta">
+                            <p>
+                                Me he sentido aislado/a o con dificultad
+                                para pedir apoyo a las personas cercanas.
+                            </p>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p10" value="0" required>
+                                    Nunca
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p10" value="1">
+                                    Varios días
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p10" value="2">
+                                    Más de la mitad
+                                </label>
+                            </div>
+                            <div class="form-field">
+                                <label>
+                                    <input type="radio" name="p10" value="3">
+                                    Casi todos los días
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <!-- BOTÓN -->
+                        <button type="submit" class="boton">
+                            Enviar respuestas →
+                        </button>
+                    </form>
+
+                    <div id="resultadoEmocional" class="resultado-emocional" hidden>
+                        <span class="resultado-etiqueta">TU RESULTADO</span>
+                        <h2>Esto es lo que reflejan tus respuestas</h2>
+
+                        <div class="puntaje-destacado">
+                            <h1 id="puntajeTotal">0</h1>
+                            <span>de 30 puntos</span>
+                        </div>
+
+                        <div class="nivel-resultado">
+                            <h3 id="nivelBienestar"></h3>
+                        </div>
+
+                        <div class="informacion-resultado">
+                            <div class="significado-resultado">
+                                <h4>¿Qué significa?</h4>
+                                <p id="significadoBienestar"></p>
+                            </div>
+
+                            <div class="consejo-resultado">
+                                <h4>Un consejo para ti</h4>
+                                <p id="consejoBienestar"></p>
+                            </div>
+                        </div>
+                        <button type="button" id="reiniciarEncuesta" class="btn btn-outline-secondary btn-sm">
+                                Volver a responder
+                            </button>
+                    
+                </div>
+        </div>
+        </div>
+    </main>
+    <!-- PIE DE PÁGINA -->
+    <footer class="py-4 bg-cetis text-white text-center">
+        <div class="container">
+            <small>
+                Preparatoria CETis No. 61 — Cuestionario Emocional
+            </small>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        
+const formulario = document.getElementById("encuesta");
+const resultadoBox = document.getElementById("resultadoEmocional");
+const reiniciarBtn = document.getElementById("reiniciarEncuesta");
+
+formulario.addEventListener("submit", function (event) {
+    event.preventDefault();
+    let total = 0;
+
+    // Sumar las respuestas seleccionadas
+    for (let i = 1; i <= 10; i++) {
+        const respuesta = formulario.querySelector(
+            'input[name="p' + i + '"]:checked'
+        );
+
+        if (!respuesta) {
+            alert("Por favor, responde todas las preguntas.");
+            return;
+        }
+
+        total += Number(respuesta.value);
+    }
+
+    let nivel = "";
+    let significado = "";
+    let consejo = "";
+
+    // Interpretar los resultados
+    if (total <= 7) {
+        nivel = "Bienestar estable";
+        significado = "Tus respuestas indican que las situaciones mencionadas se han presentado con poca frecuencia. Muestras un manejo emocional saludable y niveles bajos de malestar reciente.";
+        consejo = "Continúa con los hábitos que te hacen sentir bien, dedica tiempo a tus actividades favoritas y sigue cuidando de ti.";
+    } 
+    else if (total <= 14) {
+        nivel = "Malestar leve";
+        significado = "Tus respuestas muestran que podrías haber experimentado momentos de estrés o cansancio ocasional. Las responsabilidades del día a día a veces pueden acumularse.";
+        consejo = "Intenta darte pequeños descansos, cuidar tus horas de sueño y organizar tus actividades sin exigirte demasiado.";
+    } 
+    else if (total <= 21) {
+        nivel = "Malestar moderado";
+        significado = "Tus respuestas muestran señales de desgaste emocional que podrían estar afectando tus actividades cotidianas. Es importante prestar atención a cómo te has sentido.";
+        consejo = "Hablar con alguien de confianza puede ayudarte. También sería recomendable buscar orientación psicológica o acercarte a una red de apoyo.";
+    } 
+    else {
+        nivel = "Malestar alto";
+        significado = "Tus respuestas indican una presencia frecuente de situaciones relacionadas con el desgaste emocional. Es importante prestar atención a tu bienestar.";
+        consejo = "Te recomendamos buscar orientación con un profesional de la salud mental para recibir acompañamiento y apoyo.";
+    }
+
+    // Mostrar los resultados
+    document.getElementById("puntajeTotal").textContent = total;
+    document.getElementById("nivelBienestar").textContent = nivel;
+    document.getElementById("significadoBienestar").textContent = significado;
+    document.getElementById("consejoBienestar").textContent = consejo;
+
+    resultadoBox.hidden = false;
+
+    resultadoBox.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+});
+
+// Reiniciar la encuesta
+reiniciarBtn.addEventListener("click", function () {
+    formulario.reset();
+    resultadoBox.hidden = true;
+
+    formulario.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+});
+
+
+    </script>
+
+    <!-- codigo de Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
